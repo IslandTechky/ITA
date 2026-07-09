@@ -18,12 +18,12 @@ export default function IndustriesSection() {
     <SectionWrapper id="industries">
       <div className="px-6 md:px-12 lg:px-20 max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <SectionLabel text="Who We Serve" />
+          <SectionLabel text="Our Impact" />
           <h2 className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl tracking-[-0.04em] text-slate-50 mb-4">
             Helping Businesses Operate Smarter
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-            Every organization has unique operational challenges. We help businesses, educational institutions, government agencies, healthcare providers, hospitality organizations, and commercial enterprises modernize operations using practical technology solutions.
+            From business data to intelligent automation, we help organizations operate more efficiently, make better decisions, and grow with confidence.
           </p>
         </div>
 

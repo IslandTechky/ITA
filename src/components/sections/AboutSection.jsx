@@ -5,9 +5,9 @@ import SectionWrapper from '@/components/SectionWrapper';
 import SectionLabel from '@/components/SectionLabel';
 
 const pillars = [
-  { icon: Target, title: 'Business-First Approach', desc: 'Technology should support your business — not complicate it. Every solution is designed around your organization\'s goals, not technology for technology\'s sake.' },
-  { icon: Zap, title: 'Measurable Outcomes', desc: 'Every engagement is focused on practical implementation with measurable business results — operational efficiency, better decisions, and long-term growth.' },
-  { icon: Shield, title: 'Trusted Implementation Partner', desc: 'We work alongside your team as a strategic technology partner — providing guidance, implementation, and ongoing support so you grow with confidence.' },
+  { icon: Target, title: 'Business-Focused Solutions', desc: 'Technology should support your business—not complicate it. Every solution is designed around your organization\'s goals, processes, and long-term growth.' },
+  { icon: Zap, title: 'Measurable Business Results', desc: 'Every implementation is focused on improving operational efficiency, reducing costs, strengthening decision-making, and delivering measurable business outcomes.' },
+  { icon: Shield, title: 'Trusted Technology Partner', desc: 'We work alongside your team as a strategic technology partner—providing guidance, implementation, and ongoing support to help your organization grow with confidence.' },
 ];
 
 export default function AboutSection({ aboutImage }) {
@@ -16,15 +16,15 @@ export default function AboutSection({ aboutImage }) {
       <div className="px-6 md:px-12 lg:px-20 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
           <div>
-            <SectionLabel text="Why Choose ITA" />
+            <SectionLabel text="About Us" />
             <h2 className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl tracking-[-0.04em] text-slate-50 mb-6">
-              Why Organizations Choose Innovative Tech Authority
+              Business Technology That Delivers Results
             </h2>
             <p className="text-slate-400 text-lg leading-relaxed mb-6">
-              Innovative Tech Authority is a Business Technology Implementation company that helps organizations modernize operations through technology, business data, automation, AI, analytics, and systems integration.
+              Innovative Tech Authority was founded on a simple belief: technology should solve business problems—not create them. We partner with organizations to understand their operations, organize and leverage their business data, and implement practical technology solutions that improve efficiency, reduce operational costs, and support better business decisions.
             </p>
             <p className="text-slate-400 leading-relaxed mb-10">
-              We work with businesses to identify operational challenges, design practical technology solutions, implement modern platforms, and improve business performance through measurable outcomes.
+              Our expertise spans Business Technology Implementation, Business Intelligence, Process Optimization, and Intelligent Automation. We don't simply deploy software—we design and implement technology solutions that align with your business goals, streamline operations, and deliver measurable business value.
             </p>
 
             <div className="space-y-6">
@@ -64,7 +64,7 @@ export default function AboutSection({ aboutImage }) {
               />
             </div>
             <div className="absolute -bottom-4 -right-4 rounded-2xl bg-blue-600/20 border border-blue-500/20 backdrop-blur-sm flex flex-col items-center justify-center px-4 py-3">
-              <span className="text-lg font-heading font-bold text-blue-400 leading-tight">Results</span>
+              <span className="text-lg font-heading font-bold text-blue-400 leading-tight">Data</span>
               <span className="text-lg font-heading font-bold text-blue-400 leading-tight">Driven</span>
             </div>
           </motion.div>

@@ -13,7 +13,7 @@ const wordVariants = {
 };
 
 export default function HeroSection({ heroImage }) {
-  const headlineWords = 'Helping Organizations Modernize, Automate, and Grow Through Business Technology'.split(' ');
+  const headlineWords = 'Smarter Business Through Data & Technology'.split(' ');
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center overflow-hidden">
@@ -57,7 +57,7 @@ export default function HeroSection({ heroImage }) {
                 variants={wordVariants}
                 className="inline-block mr-[0.3em]"
                 style={
-                  ['Modernize,', 'Automate,', 'Grow'].includes(word)
+                  ['Data', '&', 'Technology'].includes(word)
                     ? { backgroundImage: 'linear-gradient(135deg, #2563EB 0%, #38BDF8 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text', paddingBottom: '0.1em' }
                     : { color: '#F8FAFC' }
                 }
@@ -73,7 +73,7 @@ export default function HeroSection({ heroImage }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.2, duration: 0.6 }}>
             
-            We help organizations make better decisions and operate more efficiently by implementing business technology, organizing business data, automating workflows, integrating systems, and deploying practical AI solutions.
+            Innovative Tech Authority helps organizations organize, secure, and leverage their business data to implement technology solutions that streamline operations, improve efficiency, reduce costs, and support better decision-making.
           </motion.p>
 
           <motion.div
@@ -86,14 +86,14 @@ export default function HeroSection({ heroImage }) {
               href="#contact"
               className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-medium text-base transition-all duration-300 pulse-glow">
               
-              Book a Consultation
+              Book a Discovery Call
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a
               href="#services"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full glass-panel text-slate-300 hover:text-white font-medium text-base transition-all duration-300 hover:border-blue-500/40">
               
-              Explore Our Services
+              Explore Solutions
             </a>
           </motion.div>
         </div>

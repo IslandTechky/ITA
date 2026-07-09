@@ -9,25 +9,25 @@ const steps = [
     num: '01',
     icon: Search,
     title: 'Discover',
-    description: 'Understand business goals, current processes, challenges, and opportunities across the organization.',
+    description: 'Understand your business processes and identify opportunities for automation, analytics, and technology implementation.',
   },
   {
     num: '02',
     icon: PenTool,
     title: 'Design',
-    description: 'Develop practical technology strategies, workflows, automation opportunities, and implementation roadmaps.',
+    description: 'Develop practical automation and technology solutions tailored to your specific workflows and business objectives.',
   },
   {
     num: '03',
     icon: Rocket,
     title: 'Implement',
-    description: 'Deploy modern business systems, automation, integrations, dashboards, and AI solutions that drive measurable outcomes.',
+    description: 'Deploy systems that improve operations and efficiency with minimal disruption to your existing processes.',
   },
   {
     num: '04',
     icon: TrendingUp,
     title: 'Optimize',
-    description: 'Continuously improve performance through analytics, reporting, automation enhancements, and ongoing business technology support.',
+    description: 'Measure results and continuously improve performance, ensuring your technology investment delivers ongoing value.',
   },
 ];
 
@@ -36,12 +36,12 @@ export default function ProcessSection() {
     <SectionWrapper id="process" className="overflow-hidden">
       <div className="px-6 md:px-12 lg:px-20 max-w-7xl mx-auto">
         <div className="text-center mb-20">
-          <SectionLabel text="Our Approach" />
+          <SectionLabel text="Our Process" />
           <h2 className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl tracking-[-0.04em] text-slate-50 mb-4">
-            Our Business Technology Approach
+            How We Work
           </h2>
           <p className="text-slate-400 text-lg max-w-xl mx-auto">
-            A proven methodology that transforms business challenges into practical, measurable technology outcomes.
+            A proven methodology that transforms business challenges into measurable technology outcomes.
           </p>
         </div>
 

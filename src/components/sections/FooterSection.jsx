@@ -28,13 +28,13 @@ export default function FooterSection() {
         </div>
         <div className="text-center mb-16">
           <h2 className="font-heading font-bold text-3xl md:text-5xl lg:text-6xl tracking-[-0.04em] text-slate-50 mb-6">
-            Let's Discuss Your Project
+            Ready to transform your business?
           </h2>
           <a
             href="#contact"
             className="group inline-flex items-center gap-2 px-10 py-4 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-medium text-lg transition-all duration-300 pulse-glow"
           >
-            Schedule a Consultation
+            Start a Project
             <ArrowUpRight size={20} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
         </div>

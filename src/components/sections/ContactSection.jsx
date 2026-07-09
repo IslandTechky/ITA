@@ -5,11 +5,11 @@ import SectionWrapper from '@/components/SectionWrapper';
 import SectionLabel from '@/components/SectionLabel';
 
 const valueProps = [
-  'Business-first approach — not technology for technology\'s sake',
-  'Practical implementation focused on measurable business outcomes',
-  'Expertise in data, automation, AI, analytics, and systems integration',
-  'Modern cloud-first architecture built for long-term growth',
-  'Personalized consulting and implementation services',
+  'Average 30% cost reduction on automated processes',
+  'Implementation in weeks, not months',
+  'No long-term contracts required',
+  'Dedicated project manager for every engagement',
+  'ROI-focused approach to every solution',
 ];
 
 const contactMethods = ['Email', 'Phone', 'Either'];
@@ -50,10 +50,10 @@ export default function ContactSection() {
           <div className="flex flex-col justify-center">
             <SectionLabel text="Get Started" />
             <h2 className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl tracking-[-0.04em] text-slate-50 mb-6">
-              Ready to Modernize Your Business?
+              Book a Discovery Call
             </h2>
             <p className="text-slate-400 text-lg leading-relaxed mb-12">
-              Whether you're improving business operations, implementing new technology, automating workflows, or exploring AI — Innovative Tech Authority can help you build practical solutions that create measurable business value.
+              Tell us about the business challenge you're facing. We'll assess your situation and propose a practical, technology-driven solution.
             </p>
 
             <div className="relative h-16 mb-10">
@@ -156,7 +156,7 @@ export default function ContactSection() {
                     <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                   ) : (
                     <>
-                      Schedule a Consultation
+                      Submit Discovery Request
                       <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
                     </>
                   )}

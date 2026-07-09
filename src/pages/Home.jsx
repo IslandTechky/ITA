@@ -5,7 +5,6 @@ import ServicesSection from '@/components/sections/ServicesSection';
 import ProcessSection from '@/components/sections/ProcessSection';
 import IndustriesSection from '@/components/sections/IndustriesSection';
 import AboutSection from '@/components/sections/AboutSection';
-import AIPlatformSection from '@/components/sections/AIPlatformSection';
 import ContactSection from '@/components/sections/ContactSection';
 import FooterSection from '@/components/sections/FooterSection';
 
@@ -30,7 +29,6 @@ export default function Home() {
       </div>
       <ProcessSection />
       <IndustriesSection />
-      <AIPlatformSection />
       <AboutSection aboutImage={ABOUT_IMAGE} />
       <ContactSection />
       <FooterSection />

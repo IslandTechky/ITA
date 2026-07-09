@@ -10,17 +10,15 @@ const services = [
     tag: 'IMPLEMENTATION',
     title: 'Business Technology Implementation',
     description:
-      'Implement and integrate modern business platforms that improve collaboration, streamline operations, and create a strong technology foundation for future growth.',
-    bullets: ['Microsoft 365', 'Cloud Solutions', 'Digital Workplace', 'System Integration', 'Technology Modernization'],
+      'Implement and integrate modern business platforms that improve collaboration, productivity, and operational performance. From CRM and ERP systems to Microsoft 365, cloud solutions, and digital workplace technologies, we ensure your technology supports your business objectives.',
     image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80',
   },
   {
     icon: BarChart3,
     tag: 'BUSINESS INTELLIGENCE',
-    title: 'Business Data & Intelligence',
+    title: 'Business Intelligence & Decision Support',
     description:
-      'Help organizations organize, govern, and leverage business data to improve reporting, decision-making, KPI visibility, and executive insight.',
-    bullets: ['Executive Dashboards', 'Business Intelligence', 'KPI Reporting', 'Data Integration', 'Analytics'],
+      'Organize, secure, and leverage business data through executive dashboards, KPI monitoring, reporting platforms, and business intelligence solutions that provide leadership with the insights needed to make confident, data-driven decisions.',
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
   },
   {
@@ -28,17 +26,15 @@ const services = [
     tag: 'AUTOMATION',
     title: 'Business Process Automation',
     description:
-      'Analyze business operations and implement intelligent automation that reduces manual work, improves productivity, connects systems, and standardizes business processes.',
-    bullets: ['Workflow Automation', 'Approvals', 'Notifications', 'Business Integrations', 'AI-Assisted Workflows'],
+      'Analyze existing business operations and implement intelligent workflows, approvals, reminders, notifications, document automation, and system integrations that streamline operations and improve efficiency across the organization.',
     image: 'https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=800&q=80',
   },
   {
     icon: Headphones,
     tag: 'CUSTOMER EXPERIENCE',
-    title: 'AI Customer Engagement Solutions',
+    title: 'Customer Engagement Automation Platform',
     description:
-      'Deploy AI-powered assistants that improve customer experience through intelligent conversations, lead qualification, appointment scheduling, customer support, and business knowledge automation.',
-    bullets: ['AI Receptionists', 'AI Customer Support', 'Lead Qualification', 'Appointment Scheduling', 'Omnichannel Communication'],
+      'Deliver exceptional customer experiences with AI-powered receptionists, appointment scheduling, lead qualification, CRM integration, omnichannel communication, and automated customer engagement designed to keep your business connected 24/7.',
     image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=80',
   },
 ];
@@ -49,10 +45,10 @@ export default function ServicesSection() {
       <div className="px-6 md:px-12 lg:px-20 max-w-7xl mx-auto">
         <SectionLabel text="What We Do" />
         <h2 className="font-heading font-bold text-3xl md:text-4xl lg:text-5xl tracking-[-0.04em] text-slate-50 mb-4">
-          Business Technology Solutions
+          Intelligence-Driven Solutions
         </h2>
         <p className="text-slate-400 text-lg max-w-2xl mb-16">
-          We implement practical technology that solves real business problems — not theoretical frameworks, but working solutions with measurable outcomes.
+          We implement practical technology that solves real business problems — not theoretical frameworks, but working systems.
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
@@ -86,17 +82,9 @@ export default function ServicesSection() {
                 <h3 className="font-heading font-bold text-lg text-slate-100 mb-3 tracking-tight leading-snug">
                   {service.title}
                 </h3>
-                <p className="text-slate-400 text-sm leading-relaxed mb-4">
+                <p className="text-slate-400 text-sm leading-relaxed">
                   {service.description}
                 </p>
-                <ul className="space-y-1 mt-auto">
-                  {service.bullets.map(b => (
-                    <li key={b} className="flex items-center gap-2 text-xs text-slate-500">
-                      <span className="w-1 h-1 rounded-full bg-blue-500 flex-shrink-0" />
-                      {b}
-                    </li>
-                  ))}
-                </ul>
               </div>
             </motion.div>
           ))}
